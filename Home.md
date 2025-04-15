@@ -1,6 +1,6 @@
 # Table of Contents
-1. [My Topic Title](#Heading1)
-2. [My topic subtitle](#my-topic-subtitle)
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#this-is-a-long-title-to-link-to)
 # Heading1
 | col1 | col2| col3 |
 --- | --- | ---
@@ -13,7 +13,7 @@
 |Reference|table with reference value, or additional information|
 
 
-### Heading3
+### This is a long title to link to
 This is the email id:   
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 #### Heading4
