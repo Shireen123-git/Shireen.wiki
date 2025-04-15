@@ -18,7 +18,7 @@ This is the email id:
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 #### Heading4
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=LmbslRxOBDw&t=4s">
+         <img src="https://img.youtube.com/vi/LmbslRxOBDw&t=4s/0.jpg" style="width:100%;">
       </a>
 </div>
