@@ -1,6 +1,7 @@
 # Table of Contents
 1. [My Topic Title](#heading-4)
-2. [My topic subtitle](#this-is-a-long-title-to-link-to)
+2. [My topic subtitle 1](#this-is-a-long-title-to-link-to)
+3. [My topic subtitle 2](#heading2)
 # Heading1
 | col1 | col2| col3 |
 --- | --- | ---
@@ -12,7 +13,7 @@
 |Task|to provide instruction information,how to do this|
 |Reference|table with reference value, or additional information|
 
-OIP.jpg
+
 ### This is a long title to link to
 This is the email id:   
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
