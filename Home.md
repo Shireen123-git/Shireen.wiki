@@ -1,5 +1,5 @@
 # Table of Contents
-1. [My Topic Title](#Heading-1)
+1. [My Topic Title](#heading-4)
 2. [My topic subtitle](#this-is-a-long-title-to-link-to)
 # Heading1
 | col1 | col2| col3 |
