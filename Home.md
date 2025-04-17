@@ -13,14 +13,17 @@
  --- | ---
 |concept|what it is all about|
 |Task|to provide instruction information,how to do this             |
-|Reference|table with reference value and work with work and value|
+|Reference|table with reference value and work with work and value|## 
+![Writing proce](https://github.com/user-attachments/assets/ba3ef6f6-397e-4618-95a7-9913364f1bc7)
 
 ## table
 | **containt one** | **Information** |
 --- | --- 
 |_concept_|what is it all about             |
 |_work_|what work to be processed          
-|_type_|how many types r there             
+|_type_|how many types r there 
+| methods|types of methods
+            
 
 ### This is a long title to link to
 This is the email id:   
