@@ -41,5 +41,16 @@ This is the email id:
 
 ![Untitled Diagram drawio](https://github.com/user-attachments/assets/4a270bca-1356-4973-bf7e-05d4fafd2425)
 
+# Table of Contents
+1. [My Topic Title](#My-Topic-Title)
+2. [My topic subtitle](#my-topic-subtitle)
+
+Tables in the wiki:
+
+| **defination type** | **Description** |
+ --- | ---
+| Content | Use it to provide conceptual information, answering the question "What is this?" |
+| method | Use it to provide instructional information, answering the question "How to do this?" |
+| steps | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
