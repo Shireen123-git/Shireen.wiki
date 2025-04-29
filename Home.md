@@ -55,6 +55,14 @@ Tables in the wiki:
 | steps | Use it to provide additional information, such as a table with reference values, or additional information |
 |
 
+- [x] Initialize repository  
+- [ ] Write documentation  
+- [ ] Review and publish  
 
+
+<details>
+  <summary>Click here for more details</summary>
+  software runs smoothly in windows!
+</details>
 
 
